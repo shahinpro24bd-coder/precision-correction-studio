@@ -5,18 +5,27 @@ import { PageHeader, SectionTitle } from "@/components/site/Layout";
 import { ContactLine } from "@/components/site/Sections";
 import { Reveal, Words, dl } from "@/components/site/Reveal";
 import { T } from "@/lib/editable";
+import { Qi, type QiName } from "@/components/site/Icons";
 
-const pillars = [
-  { icon: "fa-drafting-compass", title: "Technical Excellence", text: "Develop your skills across BIM coordination, MEP engineering and turnkey interior fit-out projects across the UAE." },
-  { icon: "fa-hard-hat", title: "Zero-Harm HSE Culture", text: "Guided by QMEP's signed HSE and Sustainability Policies with dedicated HSE Officers, training and site supervision." },
-  { icon: "fa-chart-line", title: "Structured Growth", text: "Clear career pathways across Projects & Operations, Engineering & BIM, Commercial & Estimation, and HSE & QA/QC." },
+const pillars: { icon: QiName; title: string; text: string }[] = [
+  { icon: "learning", title: "Learn From Experienced Engineers", text: "Work beside engineers and supervisors with nearly 20 years of UAE project experience, and build real skills in HVAC, electrical, plumbing and fire fighting works." },
+  { icon: "safety", title: "Safety Comes First", text: "Every site runs under our HSE Policy, with proper training, supervision and resources, so everyone goes home safe." },
+  { icon: "growth", title: "Room To Grow", text: "From site to design office, we develop our people and give them more responsibility as their skills grow." },
+  { icon: "team", title: "One Team, One Standard", text: "We work together with accountability and respect, and we share one goal on every project: quality work, delivered on time." },
+];
+
+const hiringSteps = [
+  { title: "Apply", text: "Send your details through the form below, or email your CV to our team." },
+  { title: "Review", text: "We read every application and match your experience with our current and upcoming projects." },
+  { title: "Interview", text: "Shortlisted candidates meet our engineering team to talk through skills and site experience." },
+  { title: "Welcome Aboard", text: "Successful candidates receive an offer and a proper site and safety induction." },
 ];
 
 const openings = [
-  { title: "MEP Project / Site Engineer", dept: "Projects & Operations", type: "Full-Time", location: "Dubai, UAE", summary: "Execute on-site HVAC, electrical, plumbing and firefighting works in coordination with supervisors, foremen and authority inspections." },
-  { title: "MEP Design & BIM Engineer", dept: "Engineering & BIM", type: "Full-Time", location: "Dubai, UAE", summary: "Deliver concept designs, detailed engineering drawings, 3D modelling, BIM coordination and authority approval submissions." },
-  { title: "Quantity Surveyor / Estimation Engineer", dept: "Commercial & Procurement", type: "Full-Time", location: "Dubai, UAE", summary: "Prepare accurate MEP and fit-out take-offs, technical evaluations, supplier comparisons and tender submissions." },
-  { title: "HSE Officer / QA-QC Engineer", dept: "HSE & QA/QC", type: "Full-Time", location: "Dubai, UAE", summary: "Uphold QMEP's Quality, HSE and Sustainability Policies through site audits, defect prevention, TAB verification and handover dossiers." },
+  { title: "MEP Project / Site Engineer", dept: "Projects & Operations", type: "Full-Time", location: "Dubai, UAE", summary: "Lead day-to-day HVAC, electrical, plumbing and fire fighting works on site. You will coordinate with supervisors and foremen, follow approved drawings and see inspections through to handover." },
+  { title: "MEP Design & BIM Engineer", dept: "Engineering & BIM", type: "Full-Time", location: "Dubai, UAE", summary: "Prepare concept and detailed MEP designs, 3D models and coordinated shop drawings, and support authority approval submissions." },
+  { title: "Quantity Surveyor / Estimation Engineer", dept: "Commercial & Procurement", type: "Full-Time", location: "Dubai, UAE", summary: "Prepare accurate MEP take-offs and estimates, compare supplier offers and support tender submissions and procurement." },
+  { title: "HSE Officer / QA-QC Engineer", dept: "HSE & QA/QC", type: "Full-Time", location: "Dubai, UAE", summary: "Keep our sites safe and our work right first time through inspections, site audits, toolbox talks and complete handover records." },
 ];
 
 const hrLines = [
@@ -92,21 +101,33 @@ export function CareersPage() {
         <span className="ab-gridbg" aria-hidden="true" />
         <div className="container position-relative">
           <SectionTitle k="careers.intro" kicker="Join Our Team" title="Build Your Career With QMEP" />
-          <p className="text-center mx-auto mb-5 rx-up" style={dl(300, { maxWidth: 780 })}>
-            <T k="careers.intro.text" d="Established in 2007, QMEP Electromechanical and Interior Works LLC's strength lies in our experienced engineering team, skilled workforce and dedicated professionals. Join us in building a better tomorrow together across the UAE." />
+          <p className="text-center mx-auto mb-5 rx-up crx-lead" style={dl(300, { maxWidth: 820 })}>
+            <T k="careers.intro.text" d="Our strength is our people: an experienced engineering team, a skilled workforce and dedicated professionals who take pride in quality work delivered on time. If you want to grow your career on real MEP projects across the UAE, we would like to hear from you." />
           </p>
           <div className="row g-4">
             {pillars.map((p, i) => (
-              <div key={p.title} className="col-lg-4">
+              <div key={p.title} className="col-lg-3 col-md-6">
                 <div className="rx-up h-100" style={dl(350 + i * 120)}>
                   <div className="crx-pillar h-100">
-                    <span className="crx-pillar-icon"><i className={`fa ${p.icon}`}></i></span>
+                    <Qi name={p.icon} className="crx-qi" />
                     <h3 className="mb-2"><T k={`careers.pillar.${i}.title`} d={p.title} line /></h3>
                     <p className="mb-0"><T k={`careers.pillar.${i}.text`} d={p.text} /></p>
                   </div>
                 </div>
               </div>
             ))}
+          </div>
+          <div className="crx-steps rx-up" style={dl(700)}>
+            <h3 className="crx-steps-title"><T k="careers.steps.title" d="How We Hire" line /></h3>
+            <ol className="crx-steps-list">
+              {hiringSteps.map((st, i) => (
+                <li key={st.title}>
+                  <span className="crx-step-num">{String(i + 1).padStart(2, "0")}</span>
+                  <strong><T k={`careers.step.${i}.title`} d={st.title} line /></strong>
+                  <p className="mb-0"><T k={`careers.step.${i}.text`} d={st.text} /></p>
+                </li>
+              ))}
+            </ol>
           </div>
         </div>
       </Reveal>
@@ -144,7 +165,7 @@ export function CareersPage() {
               <h4 className="section-title rx-left" style={dl(0)}><T k="careers.apply.kicker" d="Apply Now" line /></h4>
               <h2 className="display-5 mb-4"><Words k="careers.apply.title" d="Start Your Application" /></h2>
               <p className="mb-4 rx-up" style={dl(300)}>
-                <T k="careers.apply.lead" d="Submit your details using the form, or email your CV directly to our recruitment team. Even if your exact role is not listed above, we review general applications from qualified MEP professionals." />
+                <T k="careers.apply.lead" d="Fill in the form or email your CV to our team. If your role is not listed above, send a general application: we are always glad to meet skilled engineers, supervisors and technicians." />
               </p>
               <div className="row g-4">
                 {hrLines.map((l, n) => (

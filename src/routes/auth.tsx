@@ -1,7 +1,6 @@
 import { createFileRoute, useNavigate } from "@tanstack/react-router";
 import { useState, type FormEvent } from "react";
 import { supabase } from "@/integrations/supabase/client";
-import { ensureAdminAccount } from "@/lib/cms.functions";
 import { usernameToEmail } from "@/lib/cms";
 
 export const Route = createFileRoute("/auth")({
@@ -28,7 +27,6 @@ function AuthPage() {
     e.preventDefault();
     setBusy(true); setErr("");
     try {
-      if (username.trim().toLowerCase() === "admin") await ensureAdminAccount();
       const { error } = await supabase.auth.signInWithPassword({ email: usernameToEmail(username), password });
       if (error) throw error;
       nav({ to: "/admin", replace: true });

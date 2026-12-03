@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## QMEP site rules
+- Never create accounts with a password written in code; admin accounts are created by the owner and given the admin role in `user_roles`. Why: a known default password lets anyone in.
+- Licence/registration numbers and client, consultant or main-contractor names never appear in public pages or metadata (`src/test/confidential-details.test.ts`). Why: the client treats them as confidential.
+- Eye-catching icons use the `Qi` badge in `src/components/site/Icons.tsx`; plain Font Awesome stays for small inline icons. Why: one consistent icon language.

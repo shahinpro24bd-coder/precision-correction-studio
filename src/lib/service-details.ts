@@ -13,7 +13,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     intro: "From concept design, 3D modelling and BIM coordination through procurement, installation, testing, adjusting and commissioning (TAB), our mechanical teams deliver technically compliant, energy-efficient HVAC, ventilation, smoke management and hot water systems across the UAE.",
     stats: [{ value: "2007", label: "established" }, { value: "BIM", label: "3D coordination" }, { value: "TAB", label: "tested & balanced" }],
     signsTitle: "What Our Mechanical Scope Covers",
-    signs: ["Concept design, detailed engineering, 3D modelling & BIM coordination", "HVAC, chilled water systems, ventilation & air distribution networks", "Smoke extraction, stairwell pressurisation & mechanical smoke control", "Hot water generation, storage, distribution & boiler systems", "Procurement & supply of approved mechanical equipment and materials", "Testing, adjusting & commissioning (TAB), authority inspections & handover"],
+    signs: ["Concept design, detailed engineering, 3D modelling & BIM coordination", "HVAC, chilled water systems, ventilation & air distribution networks", "Smoke extraction, stairwell pressurisation & mechanical smoke control", "Hot water generation, storage & distribution", "Procurement & supply of approved mechanical equipment and materials", "Testing, adjusting & commissioning (TAB), authority inspections & handover"],
     benefits: [
       { icon: "fa-drafting-compass", title: "BIM & Authority Compliance", text: "Technical submissions, 3D coordination and statutory approvals." },
       { icon: "fa-award", title: "Quality Assurance", text: "Strict QA/QC inspections, snagging closure and performance verification." },
@@ -42,10 +42,10 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     ],
   },
   plumbing: {
-    intro: "We engineer and install complete domestic water supply, hot water and boiler systems, sanitary plumbing, soil and waste drainage, stormwater networks and pumping installations built for long-term reliability and regulatory compliance.",
-    stats: [{ value: "Water", label: "& hot water supply" }, { value: "Drainage", label: "soil, waste & storm" }, { value: "Pumps", label: "& boiler systems" }],
+    intro: "We engineer and install complete domestic water supply, hot water systems, sanitary plumbing, soil and waste drainage, stormwater networks and pumping installations built for long-term reliability and regulatory compliance.",
+    stats: [{ value: "Water", label: "& hot water supply" }, { value: "Drainage", label: "soil, waste & storm" }, { value: "Pumps", label: "& water storage" }],
     signsTitle: "What Our Plumbing & Drainage Scope Covers",
-    signs: ["Domestic cold & hot water supply and distribution", "Hot water generation, storage tanks & boiler systems", "Sanitary plumbing fixtures and installations", "Soil and waste drainage piping networks", "Stormwater drainage and associated pumping systems", "Pressure testing, commissioning, handover & O&M"],
+    signs: ["Domestic cold & hot water supply and distribution", "Hot water generation & storage tanks", "Sanitary plumbing fixtures and installations", "Soil and waste drainage piping networks", "Stormwater drainage and associated pumping systems", "Pressure testing, commissioning, handover & O&M"],
     benefits: [
       { icon: "fa-tint", title: "Engineered Reliability", text: "Water supply, drainage and pumping systems built to specification." },
       { icon: "fa-award", title: "Quality Workmanship", text: "Proactive QA/QC checks to prevent defects and rework." },

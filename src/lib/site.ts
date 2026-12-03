@@ -11,37 +11,22 @@ const elv = elvAsset.url;
 import interiorSiteAsset from "@/assets/project-yaba-arzaz-site.webp.asset.json";
 const interior = interiorSiteAsset.url;
 
-// Official company details from QMEP Pre-Qualification Document & Dubai DED Commercial License No. 597867.
+// Company details shown on the site. Licence and registration numbers are confidential: never add them here.
 export const company = {
   name: "QMEP Electromechanical and Interior Works LLC",
   legalName: "QMEP Electromechanical Works LLC",
   short: "QMEP",
   phone: "+971 4 229 7339",
   phoneHref: "tel:+97142297339",
-  mobile: "+971 56 233 5339",
-  mobileHref: "tel:+971562335339",
+  mobile: "+971 58 593 3214",
+  mobileHref: "tel:+971585933214",
   fax: "+971 4 229 7449",
-  whatsappHref: "https://wa.me/971562335339",
-  email: "Ummarkoppans@gmail.com",
+  whatsappHref: "https://wa.me/971585933214",
+  email: "info@qmep.ae",
   address: "Office 101-519, Hor Al Anz, Deira, P.O. Box 66916, Dubai, UAE",
   hours: "Mon – Sat, 8:00 AM – 6:00 PM",
   established: "2007",
-  licenseNo: "597867",
-  registerNo: "1013054",
-  dcciNo: "121391",
-  dunsNo: "561759882",
 };
-
-export const licensedActivities = [
-  "Electromechanical Equipment Installation and Maintenance",
-  "Air-Conditioning, Ventilations & Air Filtration Systems Installation & Maintenance",
-  "Electrical Fittings & Fixtures Repairing & Maintenance",
-  "Plumbing & Sanitary Installation",
-  "False Ceiling & Light Partitions Installation",
-  "Carpentry & Wood Flooring Works",
-  "Painting Contracting",
-  "Building Cleaning Services",
-] as const;
 
 export type Service = {
   slug: string;
@@ -59,13 +44,13 @@ export const services: Service[] = [
     title: "HVAC & Mechanical Systems",
     icon: "fa-snowflake",
     image: hvac,
-    summary: "Design, supply, installation, testing and commissioning of HVAC, chilled water, ventilation, smoke management and boiler systems.",
+    summary: "Design, supply, installation, testing and commissioning of HVAC, chilled water, ventilation and smoke management systems.",
     items: [
       "MEP Design, 3D Modelling & BIM Coordination",
       "HVAC & Chilled Water Systems",
       "Ventilation & Air Distribution Networks",
       "Smoke Extraction & Stairwell Pressurisation",
-      "Hot Water & Boiler Systems",
+      "Hot Water Systems",
       "Testing, Adjusting & Commissioning (TAB)",
     ],
     cta: "Enquire About HVAC & Mechanical",
@@ -98,7 +83,7 @@ export const services: Service[] = [
       "Soil & Waste Drainage Systems",
       "Stormwater Drainage Networks",
       "Water Storage & Pumping Systems",
-      "Hot Water Generation & Boiler Systems",
+      "Hot Water Generation Systems",
     ],
     cta: "Enquire About Plumbing & Drainage",
   },
@@ -155,7 +140,7 @@ export const services: Service[] = [
 export const whyUs = [
   { icon: "fa-award", title: "Quality Excellence", text: "Maintaining high standards of workmanship, technical compliance and quality assurance at every stage." },
   { icon: "fa-stopwatch", title: "Speed & Efficiency", text: "Optimizing resources, streamlining processes and adopting proactive execution for timely completion." },
-  { icon: "fa-history", title: "Nearly 20 Years in UAE", text: "Established in 2007 in Dubai (DED License No. 597867), delivering turnkey MEP and interior solutions." },
+  { icon: "fa-history", title: "Nearly 20 Years in UAE", text: "Established in 2007 in Dubai, delivering turnkey MEP and interior solutions." },
   { icon: "fa-handshake", title: "Client Satisfaction", text: "Tailored engineering solutions, accountability, lasting relationships and dependable after-sales support." },
   { icon: "fa-drafting-compass", title: "Technical Excellence", text: "Experienced engineers, 3D/BIM coordination, skilled workforce and modern construction practices." },
   { icon: "fa-hard-hat", title: "HSE & Sustainability", text: "Committed to zero harm, safe workplaces, UAE regulatory compliance and environmental responsibility." },
@@ -171,11 +156,11 @@ export const processSteps = [
 ];
 
 export const faqs = [
-  { q: "What services does QMEP provide?", a: "QMEP Electromechanical and Interior Works LLC delivers turnkey MEP services (HVAC, electrical, plumbing, drainage, smoke management, hot water & boilers), Fire & Life Safety systems, ELV, Security & BMS systems, Interior Design & Fit-Out works, plus DLP, O&M and Annual Maintenance Contracts (AMC)." },
-  { q: "When was QMEP established and where are you licensed?", a: "QMEP was established in 2007 in Dubai, UAE (Dubai Department of Economy and Tourism License No. 597867, Commercial Register No. 1013054, Dubai Chamber Membership No. 121391), bringing nearly 20 years of industry experience." },
+  { q: "What services does QMEP provide?", a: "QMEP Electromechanical and Interior Works LLC delivers turnkey MEP services (HVAC, electrical, plumbing, drainage, smoke management, hot water), Fire & Life Safety systems, ELV, Security & BMS systems, Interior Design & Fit-Out works, plus DLP, O&M and Annual Maintenance Contracts (AMC)." },
+  { q: "When was QMEP established?", a: "QMEP was established in 2007 in Dubai, UAE, and brings nearly 20 years of industry experience delivering turnkey MEP solutions for construction and development projects." },
   { q: "Which project sectors do you serve?", a: "We deliver MEP and interior fit-out solutions across healthcare, cultural heritage, residential developments, commercial and retail spaces, hospitality and restaurants, and industrial developments across the UAE." },
   { q: "Does QMEP cover the full project lifecycle?", a: "Yes. We cover concept design, 3D/BIM coordination and authority approvals through procurement, installation, testing, adjusting and commissioning (TAB), snagging, authority inspections, handover, DLP, O&M and AMC." },
   { q: "How do you manage Quality, HSE and Sustainability?", a: "QMEP operates under formal Quality, HSE and Sustainability Policies led by management, with dedicated QA/QC Engineers and HSE Officers ensuring UAE regulatory compliance, defect prevention, zero-harm workplaces and sustainable construction practices." },
   { q: "Which areas of the UAE do you operate in?", a: "Headquartered in Deira, Dubai (Office 101-519, Hor Al Anz), we execute MEP and interior fit-out projects across Dubai, Abu Dhabi and the wider UAE." },
-  { q: "How can I request a quotation or pre-qualification proposal?", a: "Submit your project requirements via our website quotation form, call our Dubai office on +971 4 229 7339, or reach us on WhatsApp at +971 56 233 5339." },
+  { q: "How can I request a quotation or pre-qualification proposal?", a: "Submit your project requirements via our website quotation form, call our Dubai office on +971 4 229 7339, or reach us on WhatsApp at +971 58 593 3214." },
 ];

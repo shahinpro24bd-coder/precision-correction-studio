@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { useState } from "react";
 import heritageHeroAsset from "@/assets/project-heritage-village.webp.asset.json";
-import { managementExperienceNote, managementProjects, projectFilters, selectedProjects, type PortfolioProject, type ProjectCategory } from "@/lib/projects";
+import { projectFilters, selectedProjects, type PortfolioProject, type ProjectCategory } from "@/lib/projects";
 import { PageHeader, SectionTitle } from "@/components/site/Layout";
 import { CtaBanner } from "@/components/site/Sections";
 import { Reveal, dl } from "@/components/site/Reveal";
@@ -22,7 +22,7 @@ export function ProjectsPage() {
         <div className="container position-relative">
           <SectionTitle k="projects.intro" kicker="Selected Project Experience" title="Delivering Quality Across Complex Projects" />
           <p className="text-center mx-auto mb-5 rx-up" style={dl(400, { maxWidth: 800 })}>
-            <T k="projects.intro.text" d="QMEP Electromechanical and Interior Works LLC showcases verified project experience across healthcare, cultural heritage, residential developments, commercial spaces and hospitality fit-outs — executed in accordance with approved drawings, UAE regulations and recognized industry standards." />
+            <T k="projects.intro.text" d="QMEP Electromechanical and Interior Works LLC showcases project experience across healthcare, cultural heritage, residential developments, commercial spaces and hospitality fit-outs — executed in accordance with approved drawings, UAE regulations and recognized industry standards." />
           </p>
           <div className="pj-filters rx-up" style={dl(500)} role="tablist">
             {projectFilters.map((f) => (
@@ -50,8 +50,8 @@ export function ProjectsPage() {
                 </div>
                 <div className="pj-body">
                   <div className="pj-meta">
-                    <div><small>{p.client ? "Client" : "Project Type"}</small><strong><T k={`projects.${p.id}.client`} d={p.client ?? p.projectType ?? p.sector} line /></strong></div>
-                    <div><small>{p.mainContractor ? "Main Contractor" : "Contractor"}</small><strong><T k={`projects.${p.id}.mc`} d={p.mainContractor ?? p.contractor} line /></strong></div>
+                    <div><small>Sector</small><strong><T k={`projects.${p.id}.sector`} d={p.projectType ?? p.sector} line /></strong></div>
+                    <div><small>Location</small><strong>{p.location}</strong></div>
                   </div>
                   <p className="pj-overview"><T k={`projects.${p.id}.overview`} d={p.overview} /></p>
                   <div className="pj-scope">
@@ -65,41 +65,6 @@ export function ProjectsPage() {
               </article>
             ))}
           </div>
-        </div>
-      </Reveal>
-
-      <Reveal as="section" className="band py-5 bg-light pjm-section">
-        <div className="container position-relative">
-          <SectionTitle k="projects.mgmt" kicker="Proven Management Experience" title="Comprehensive MEP Expertise Across Landmark UAE Developments" />
-          <p className="text-center mx-auto mb-4 rx-up" style={dl(250, { maxWidth: 880 })}>
-            <T k="projects.mgmt.lead" d="QMEP's strength is reinforced by the extensive technical expertise and execution track record of its management team, gained during their previous tenure with Spectrumcube LLC across flagship luxury hospitality, healthcare, corporate, retail and government residential projects." />
-          </p>
-          <div className="pjm-grid">
-            {managementProjects.map((m, i) => (
-              <article key={m.code} className="pjm-card rx-up" style={dl(250 + i * 70)}>
-                <div className="pjm-top">
-                  <span className="pjm-code">{m.code}</span>
-                  <span className="pjm-sector">{m.sector}</span>
-                </div>
-                <h3 className="pjm-title"><T k={`projects.mgmt.${i}.title`} d={m.title} line /></h3>
-                <p className="pjm-loc"><i className="fa fa-map-marker-alt me-2 text-primary"></i>{m.location}</p>
-                <p className="pjm-desc">{m.overview}</p>
-                <dl className="pjm-facts">
-                  <div><dt>Client</dt><dd>{m.client}</dd></div>
-                  {m.consultant && <div><dt>Consultant</dt><dd>{m.consultant}</dd></div>}
-                  <div><dt>Main Contractor</dt><dd>{m.mainContractor}</dd></div>
-                  <div><dt>MEP Contractor</dt><dd>{m.mepContractor}</dd></div>
-                </dl>
-                <div className="pj-scope">
-                  {m.highlights.map((h) => <span key={h}>{h}</span>)}
-                </div>
-              </article>
-            ))}
-          </div>
-          <p className="pjm-note rx-up" style={dl(500)}>
-            <i className="fa fa-info-circle me-2 text-primary"></i>
-            <T k="projects.mgmt.note" d={managementExperienceNote} />
-          </p>
         </div>
       </Reveal>
 
@@ -118,9 +83,6 @@ export function ProjectsPage() {
               <h3>{active.title}</h3>
               <p>{active.overview}</p>
               <dl className="pjm-facts pjm-facts--modal">
-                {active.client && <div><dt>Client</dt><dd>{active.client}</dd></div>}
-                {active.consultant && <div><dt>Consultant</dt><dd>{active.consultant}</dd></div>}
-                {active.mainContractor && <div><dt>Main Contractor</dt><dd>{active.mainContractor}</dd></div>}
                 {active.projectType && <div><dt>Project Type</dt><dd>{active.projectType}</dd></div>}
                 <div><dt>MEP / Fit-Out Contractor</dt><dd>{active.contractor}</dd></div>
               </dl>

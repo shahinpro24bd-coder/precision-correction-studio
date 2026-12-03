@@ -12,6 +12,7 @@ const about1 = about1Asset.url;
 import whySubAsset from "@/assets/why-sub.webp.asset.json";
 const whySub = whySubAsset.url;
 import { T, Img, useEditable } from "@/lib/editable";
+import { Qi, hasQi } from "@/components/site/Icons";
 
 export function ServicesGrid() {
   const { edit, get } = useEditable();
@@ -58,7 +59,7 @@ export function ServicesGrid() {
                 <span className="svx-shade" aria-hidden="true" />
                 <div className="svx-body">
                   <div className="svx-top">
-                    <span className="svx-icon"><i className={`fa ${s.icon}`}></i></span>
+                    {hasQi(s.slug) ? <Qi name={s.slug} className="svx-qi" /> : <span className="svx-icon"><i className={`fa ${s.icon}`}></i></span>}
                     <span className="svx-num">{String(i + 1).padStart(2, "0")}</span>
                   </div>
                   <h3 className="svx-ctitle"><T k={`services.${i}.title`} d={s.title} /></h3>
@@ -222,7 +223,7 @@ export function WhyUs() {
                   </div>
                 </div>
                 <div className="wcx-sub-wrap wcx-rv" style={{ ["--d" as string]: "400ms" }}>
-                  <Img k="why.img2" d={whySub} className="wcx-sub" alt="QMEP technician on site" />
+                  <Img k="why.img2" d={whySub} className="wcx-sub" alt="QMEP engineers inspecting chilled water pipework on site" />
                 </div>
                 <a className="wcx-call wcx-rv" style={{ ["--d" as string]: "550ms" }} href={company.phoneHref}>
                   <span className="wcx-call-icon"><span className="wcx-call-pulse" aria-hidden="true" /><i className="fa fa-phone-alt"></i></span>

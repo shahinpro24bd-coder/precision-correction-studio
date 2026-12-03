@@ -1,6 +1,5 @@
 import { Link } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
-import yabaSiteAsset from "@/assets/project-yaba-arzaz-site.webp.asset.json";
 import dubaiHospitalAsset from "@/assets/project-dubai-hospital.webp.asset.json";
 import heritageVillageAsset from "@/assets/project-heritage-village.webp.asset.json";
 import alWarqaAsset from "@/assets/project-al-warqa-g9.webp.asset.json";
@@ -16,6 +15,7 @@ import aboutPosterAsset from "@/assets/about-electromechanical-hd-poster.webp.as
 import legacyAboutVideo from "@/assets/legacy/about-electromechanical.mp4.asset.json";
 import legacyAboutPoster from "@/assets/legacy/about-electromechanical-poster.webp.asset.json";
 import { SiteVideo } from "@/components/site/SiteVideo";
+import { Qi, type QiName } from "@/components/site/Icons";
 
 /** A saved admin value that is just an old built-in file counts as "not customised". */
 const custom = (v: string, ...stale: string[]) => (v && !stale.includes(v) ? v : "");
@@ -243,9 +243,6 @@ export function HomeContent() {
                   <span className="abm-corner abm-corner-bl" aria-hidden="true" />
                   <span className="abm-corner abm-corner-br" aria-hidden="true" />
                 </div>
-                <div className="abm-sub-wrap rv" style={{ ["--d" as string]: "250ms" }}>
-                  <Img k="home.about.img2" d={yabaSiteAsset.url} className="abm-sub" alt="QMEP team executing fit-out and MEP works at YABA ARZAZ Restaurant" />
-                </div>
               </div>
             </div>
             <div className="col-lg-6 abm-copy">
@@ -258,17 +255,17 @@ export function HomeContent() {
                   ));
                 })()}
               </h2>
-              <p className="abm-lead rv" style={{ ["--d" as string]: "300ms" }}><T k="home.about.lead" d="Established in 2007, QMEP Electromechanical and Interior Works LLC is a UAE electromechanical and interior fit-out contractor with nearly 20 years of industry experience." /></p>
-              <p className="abm-text rv" style={{ ["--d" as string]: "380ms" }}><T k="home.about.text" d="We deliver integrated, turnkey MEP and interior solutions across the entire project lifecycle — from concept design, 3D/BIM coordination and authority approvals through procurement, installation, testing, commissioning, handover, DLP, O&M and AMC." /></p>
+              <p className="abm-lead rv" style={{ ["--d" as string]: "300ms" }}><T k="home.about.lead" d="QMEP Electromechanical Works LLC is a professional electromechanical contracting company in the United Arab Emirates, with nearly 20 years of industry experience in delivering comprehensive Mechanical, Electrical and Plumbing (MEP) solutions for construction and development projects." /></p>
+              <p className="abm-text rv" style={{ ["--d" as string]: "380ms" }}><T k="home.about.text" d="Established in 2007, QMEP provides integrated, turnkey MEP services covering the entire project lifecycle – from concept design, engineering and technical coordination through procurement, installation, testing, commissioning, handover and maintenance." /></p>
               <ul className="abm-specs">
-                {[
-                  { icon: "fa-award", text: "Quality Excellence" },
-                  { icon: "fa-stopwatch", text: "Speed & Efficiency" },
-                  { icon: "fa-drafting-compass", text: "Engineering & BIM" },
-                  { icon: "fa-handshake", text: "Lasting Client Relationships" },
-                ].map((f, fi) => (
+                {([
+                  { icon: "quality", text: "Quality Excellence", note: "Workmanship & technical compliance" },
+                  { icon: "speed", text: "Speed & Efficiency", note: "Delivered on time and on budget" },
+                  { icon: "engineering", text: "Engineering & BIM", note: "Experienced, skilled engineering team" },
+                  { icon: "partnership", text: "Lasting Client Relationships", note: "Dependable after-sales support" },
+                ] satisfies { icon: QiName; text: string; note: string }[]).map((f, fi) => (
                   <li key={f.text} className="rv" style={{ ["--d" as string]: `${460 + fi * 80}ms` }}>
-                    <div className="abm-spec"><span className="abm-spec-ico" aria-hidden="true"><i className={`fa ${f.icon}`}></i></span><span className="abm-spec-text"><T k={`home.about.f${fi}`} d={f.text} /></span></div>
+                    <div className="abm-spec"><Qi name={f.icon} /><span className="abm-spec-text"><strong><T k={`home.about.f${fi}`} d={f.text} /></strong><small><T k={`home.about.f${fi}n`} d={f.note} /></small></span></div>
                   </li>
                 ))}
               </ul>
