@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
-import dubaiHospitalAsset from "@/assets/project-dubai-hospital.webp.asset.json";
+import buildingsAsset from "@/assets/buildings.webp.asset.json";
 import heritageVillageAsset from "@/assets/project-heritage-village.webp.asset.json";
 import alWarqaAsset from "@/assets/project-al-warqa-g9.webp.asset.json";
 import sushiWamaAsset from "@/assets/project-sushiwama.webp.asset.json";
@@ -44,7 +44,7 @@ const audiences = [
     text: "Turnkey MEP and interior fit-out solutions for residential villas, towers, commercial and industrial developments across the UAE.",
   },
   {
-    img: dubaiHospitalAsset.url, icon: "fa-hard-hat", title: "Main Contractors", sub: "Healthcare & Institutional",
+    img: buildingsAsset.url, icon: "fa-hard-hat", title: "Main Contractors", sub: "Healthcare & Institutional",
     text: "Disciplined electromechanical execution coordinated with approved drawings, authority regulations, project schedules and HSE standards.",
   },
   {

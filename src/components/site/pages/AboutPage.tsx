@@ -28,12 +28,12 @@ const approachIcons = ["fa-drafting-compass", "fa-boxes", "fa-tools", "fa-clipbo
 const sectors = ["Healthcare", "Cultural Heritage", "Residential Developments", "Commercial & Retail", "Hospitality & Restaurants", "Industrial Developments", "Design & Build Fit-Out", "DLP, O&M & AMC"];
 
 const values = [
-  { icon: "fa-award", title: "Quality Excellence", text: "Maintaining high standards of workmanship, technical compliance and quality assurance throughout every stage of project delivery." },
-  { icon: "fa-stopwatch", title: "Speed and Efficiency", text: "Optimizing resources, streamlining processes and adopting effective execution strategies to achieve timely project completion." },
-  { icon: "fa-handshake", title: "Client Satisfaction", text: "Understanding client requirements and delivering tailored engineering solutions that provide lasting value and after-sales support." },
-  { icon: "fa-drafting-compass", title: "Technical Excellence", text: "Developing our people, strengthening engineering capabilities and embracing modern technologies and best industry practices." },
-  { icon: "fa-hard-hat", title: "Health, Safety and Environment", text: "Promoting a safe working environment, zero-harm HSE practices and responsible construction practices across all sites." },
-  { icon: "fa-chart-line", title: "Continuous Improvement", text: "Building a culture of accountability, teamwork, innovation and operational excellence." },
+  { icon: "quality" as const, title: "Quality Excellence", text: "Maintaining high standards of workmanship, technical compliance and quality assurance throughout every stage of project delivery." },
+  { icon: "speed" as const, title: "Speed and Efficiency", text: "Optimizing resources, streamlining processes and adopting effective execution strategies to achieve timely project completion." },
+  { icon: "partnership" as const, title: "Client Satisfaction", text: "Understanding client requirements and delivering tailored engineering solutions that provide lasting value and after-sales support." },
+  { icon: "engineering" as const, title: "Technical Excellence", text: "Developing our people, strengthening engineering capabilities and embracing modern technologies and best industry practices." },
+  { icon: "safety" as const, title: "Health, Safety and Environment", text: "Promoting a safe working environment, zero-harm HSE practices and responsible construction practices across all sites." },
+  { icon: "growth" as const, title: "Continuous Improvement", text: "Building a culture of accountability, teamwork, innovation and operational excellence." },
 ];
 
 const SLOGAN = "Where Quality Meets Speed";
@@ -41,7 +41,7 @@ const SLOGAN = "Where Quality Meets Speed";
 const policies = [
   {
     title: "Quality Policy Statement",
-    icon: "fa-award",
+    icon: "quality" as const,
     motto: "Together, we are committed to Quality in everything we do.",
     summary: "Delivering high quality MEP solutions that meet and exceed client expectations, preventing defects and driving continual improvement.",
     intro: "At QMEP Electromechanical Works LLC, we are committed to delivering high quality MEP solutions that meet and exceed our clients' expectations, in accordance with applicable standards, codes and regulations. Quality is at the heart of our business and is an integral part of our culture, strategy and every activity we undertake.",
@@ -57,7 +57,7 @@ const policies = [
   },
   {
     title: "HSE Policy",
-    icon: "fa-hard-hat",
+    icon: "safety" as const,
     motto: "Together, we are committed to a Safe, Healthy and Sustainable Environment.",
     summary: "Proactive risk management, UAE HSE compliance, proper training and supervision to achieve zero harm across every project site.",
     intro: "At QMEP Electromechanical Works LLC, we are committed to providing a safe, healthy and sustainable working environment for our employees, contractors, visitors and the community, while minimizing our environmental impact through responsible and efficient use of resources.",
@@ -74,7 +74,7 @@ const policies = [
   },
   {
     title: "Sustainability Policy",
-    icon: "fa-leaf",
+    icon: "sustainability" as const,
     motto: "Together, we are committed to a Sustainable Future.",
     summary: "Minimizing environmental footprint through energy-efficient technologies, responsible waste management, resource conservation and ethical governance.",
     intro: "At QMEP Electromechanical Works LLC, we are committed to conducting our business in a responsible and sustainable manner, balancing economic growth with environmental care, social responsibility and good governance, for the benefit of current and future generations.",
@@ -206,7 +206,7 @@ export function AboutPage() {
               {values.map((v, i) => (
                 <div key={v.title} className="abx-value rx-right" style={dl(250 + i * 120)}>
                   <span className="abx-value-num">{String(i + 1).padStart(2, "0")}</span>
-                  <span className="abx-value-icon"><i className={`fa ${v.icon}`}></i></span>
+                  <Qi name={v.icon} className="abx-value-qi" />
                   <div><h3><T k={`about.value.${i}.title`} d={v.title} line /></h3><p className="mb-0"><T k={`about.value.${i}.text`} d={v.text} /></p></div>
                   <i className="fa fa-arrow-right abx-value-arrow"></i>
                 </div>
@@ -250,7 +250,7 @@ export function AboutPage() {
                     <span className="abx-pol-slogan">{SLOGAN}</span>
                   </div>
                   <div className="abx-pol-body">
-                    <span className="abx-pol-ico" aria-hidden="true"><i className={`fa ${pol.icon}`}></i></span>
+                    <Qi name={pol.icon} className="abx-pol-qi" />
                     <h3><T k={`about.pol.${i}.title`} d={pol.title} line /></h3>
                     <p className="abx-pol-motto">“{pol.motto}”</p>
                     <p className="mb-3">{pol.summary}</p>

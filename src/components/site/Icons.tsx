@@ -1,18 +1,18 @@
 import {
   Award, Cctv, DraftingCompass, Droplets, Fan, Flame, Gauge, Handshake, PaintRoller, Target, Telescope, Zap,
-  GraduationCap, HardHat, TrendingUp, Users, type LucideIcon,
+  GraduationCap, HardHat, Leaf, TrendingUp, Users, type LucideIcon,
 } from "lucide-react";
 
 export type QiName =
   | "quality" | "speed" | "engineering" | "partnership" | "mission" | "vision"
   | "mechanical" | "electrical" | "plumbing" | "fire-protection" | "elv" | "interior"
-  | "learning" | "safety" | "growth" | "team";
+  | "learning" | "safety" | "growth" | "team" | "sustainability";
 
 const ICONS: Record<QiName, LucideIcon> = {
   quality: Award, speed: Gauge, engineering: DraftingCompass, partnership: Handshake,
   mission: Target, vision: Telescope,
   mechanical: Fan, electrical: Zap, plumbing: Droplets, "fire-protection": Flame, elv: Cctv, interior: PaintRoller,
-  learning: GraduationCap, safety: HardHat, growth: TrendingUp, team: Users,
+  learning: GraduationCap, safety: HardHat, growth: TrendingUp, team: Users, sustainability: Leaf,
 };
 
 export const hasQi = (name: string): name is QiName => name in ICONS;
