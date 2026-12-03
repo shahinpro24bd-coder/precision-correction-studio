@@ -17,6 +17,8 @@ describe("Vercel / external host media URLs", () => {
         original_filename: string;
         size: number;
       };
+      // Files above the repository's 10 MB per-file limit cannot be mirrored; other hosts reach them through MEDIA_ORIGIN.
+      if (pointer.size > 10 * 1024 * 1024) continue;
       const mirrored = join(publicMediaDir, pointer.original_filename);
       expect(statSync(mirrored).size).toBe(pointer.size);
       const resolved = resolveExternalMediaUrl(pointer, join(assetsDir, file), {

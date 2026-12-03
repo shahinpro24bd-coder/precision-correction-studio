@@ -33,3 +33,4 @@ use the editor.
 - Never create accounts with a password written in code; admin accounts are created by the owner and given the admin role in `user_roles`. Why: a known default password lets anyone in.
 - Licence/registration numbers and client, consultant or main-contractor names never appear in public pages or metadata (`src/test/confidential-details.test.ts`). Why: the client treats them as confidential.
 - Eye-catching icons use the `Qi` badge in `src/components/site/Icons.tsx`; plain Font Awesome stays for small inline icons. Why: one consistent icon language.
+- Every `src/assets/*.asset.json` file up to 10 MB needs a same-named copy in `public/media` (`src/test/media-urls.test.ts`); larger ones cannot be committed and need `MEDIA_ORIGIN` on other hosts. Why: the site must also run outside Lovable.
