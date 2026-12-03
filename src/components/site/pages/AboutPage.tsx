@@ -18,9 +18,9 @@ const hero1 = hero1Asset.url;
 const about1 = about1Asset.url;
 
 const pillars = [
-  { letter: "M", word: "Mechanical", img: hvacImgAsset.url, text: "HVAC and air conditioning systems, chilled water networks, ventilation, smoke management and stairwell pressurisation.", items: ["HVAC & Chilled Water", "Smoke Control", "Testing & TAB"] },
-  { letter: "E", word: "Electrical", img: elecImgAsset.url, text: "Power distribution, lighting, emergency lighting, Central Battery Systems (CBS), small power, earthing, lightning protection and ELV / BMS.", items: ["Power & Lighting", "CBS & Earthing", "ELV & BMS"] },
-  { letter: "P", word: "Plumbing", img: plumbImgAsset.url, text: "Domestic water supply, sanitary plumbing, soil and waste drainage, stormwater drainage, pumping systems and integrated firefighting networks.", items: ["Water & Drainage", "Pumping Systems", "Firefighting"] },
+  { letter: "M", word: "Mechanical", img: hvacImgAsset.url, text: "Heating, ventilation and air conditioning systems, including chilled water systems, ventilation and air distribution networks, smoke management, and hot water and boiler systems.", items: ["HVAC & Chilled Water", "Smoke Management", "Hot Water & Boilers"] },
+  { letter: "E", word: "Electrical", img: elecImgAsset.url, text: "Power distribution, lighting, emergency lighting, small power, earthing, lightning protection and associated electrical infrastructure.", items: ["Power & Lighting", "Emergency Lighting", "Earthing & Lightning Protection"] },
+  { letter: "P", word: "Plumbing", img: plumbImgAsset.url, text: "Domestic water supply, sanitary plumbing, soil and waste drainage, stormwater drainage and associated pumping systems.", items: ["Water Supply", "Soil, Waste & Stormwater Drainage", "Pumping Systems"] },
 ];
 
 const approachIcons = ["fa-drafting-compass", "fa-boxes", "fa-tools", "fa-clipboard-check", "fa-shield-alt"];

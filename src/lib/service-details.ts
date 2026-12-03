@@ -13,7 +13,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     intro: "From concept design, 3D modelling and BIM coordination through procurement, installation, testing, adjusting and commissioning (TAB), our mechanical teams deliver technically compliant, energy-efficient HVAC, ventilation, smoke management and hot water systems across the UAE.",
     stats: [{ value: "2007", label: "established" }, { value: "BIM", label: "3D coordination" }, { value: "TAB", label: "tested & balanced" }],
     signsTitle: "What Our Mechanical Scope Covers",
-    signs: ["Concept design, detailed engineering, 3D modelling & BIM coordination", "HVAC, chilled water systems, ventilation & air distribution networks", "Smoke extraction, stairwell pressurisation & mechanical smoke control", "Hot water generation, storage & distribution", "Procurement & supply of approved mechanical equipment and materials", "Testing, adjusting & commissioning (TAB), authority inspections & handover"],
+    signs: ["Concept design, detailed engineering, 3D modelling & BIM coordination", "HVAC, chilled water systems, ventilation & air distribution networks", "Smoke extraction, stairwell pressurisation & mechanical smoke control", "Hot water generation, storage, distribution & boiler systems", "Procurement & supply of approved mechanical equipment and materials", "Testing, adjusting & commissioning (TAB), authority inspections & handover"],
     benefits: [
       { icon: "fa-drafting-compass", title: "BIM & Authority Compliance", text: "Technical submissions, 3D coordination and statutory approvals." },
       { icon: "fa-award", title: "Quality Assurance", text: "Strict QA/QC inspections, snagging closure and performance verification." },

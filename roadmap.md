@@ -9,11 +9,10 @@ Client corrections (Qmep_comments_on_website2.docx):
 - [x] 5. Remove YABA Arzaz photo from home About, improve the on-site video
 - [x] 6. Eye-catching icons for the four About highlights
 - [x] 7. Service card icons more eye-catching
-- [x] 8a. "boiler systems" removed, two-engineers photo replaced
-- [ ] 8b. Service wording checked line by line against the PQ — waiting on the PQ document
+- [x] 8. Service wording matched to the PQ, two-engineers photo replaced
 - [x] 9. Mission ends "commitment to Safety and Quality"
 - [x] 10. Better Mission / Vision icons, replace Dubai Hospital photo
-- [ ] 11. Mechanical / Electrical / Plumbing wording vs PQ — waiting on PQ document
+- [x] 11. Mechanical / Electrical / Plumbing wording matched to the PQ
 - [x] 12. Remove organization chart
 - [x] 13. Policies show the real logo and slogan "Where Quality Meets Speed"
 - [x] 14. Remove confidential licence details everywhere, replace with something interesting
