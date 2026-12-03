@@ -94,7 +94,7 @@ const policies = [
 // Company snapshot shown in place of registration details (those are confidential and stay off the site).
 const glance = [
   { value: "2007", label: "Established in Dubai", icon: "fa-flag" },
-  { value: "20", label: "Years of industry experience, nearly", icon: "fa-history" },
+  { value: "~20", label: "Years of industry experience", icon: "fa-history" },
   { value: String(services.length), label: "Integrated service disciplines", icon: "fa-layer-group" },
   { value: String(processSteps.length), label: "Lifecycle stages, design to maintenance", icon: "fa-sync-alt" },
 ];
